@@ -1,0 +1,73 @@
+id,from,reply_to,return_path,subject,body,label,group
+1-11-0,notice@example.com,help@other.test,,Storage,"Hello Sara, Your cloud storage will be deleted. Verify your account now. ",1,1-11
+1-11-1,notice@example.com,,,Storage,"Hello Omar, Your cloud storage will be deleted. Verify your account now. http://secure.login.account.example.test/v",1,1-11
+1-11-2,notice@example.com,,,Storage,"Hello Lina, Your cloud storage will be deleted. Verify your account now. http://bit.ly/x9",1,1-11
+1-11-3,notice@example.com,help@other.test,,Storage,"Hello Yazan, Your cloud storage will be deleted. Verify your account now. http://bank.example.com@evil.test/a",1,1-11
+1-11-4,notice@example.com,,,Storage,"Hello Noor, Your cloud storage will be deleted. Verify your account now. ",1,1-11
+1-11-5,notice@example.com,,,Storage,"Hello Ahmad, Your cloud storage will be deleted. Verify your account now. http://verify-account.test/go",1,1-11
+1-11-6,notice@example.com,help@other.test,,Storage,"Hello Rami, Your cloud storage will be deleted. Verify your account now. http://bank.example.com@evil.test/a",1,1-11
+1-11-7,notice@example.com,,,Storage,"Hello Dana, Your cloud storage will be deleted. Verify your account now. http://secure.login.account.example.test/v",1,1-11
+1-11-8,notice@example.com,,,Storage,"Hello Zaid, Your cloud storage will be deleted. Verify your account now. ",1,1-11
+1-11-9,notice@example.com,help@other.test,,Storage,"Hello Hala, Your cloud storage will be deleted. Verify your account now. http://192.0.2.7/login",1,1-11
+1-11-10,notice@example.com,,,Storage,"Hello Tala, Your cloud storage will be deleted. Verify your account now. http://secure.login.account.example.test/v",1,1-11
+1-11-11,notice@example.com,,,Storage,"Hello Faris, Your cloud storage will be deleted. Verify your account now. http://secure.login.account.example.test/v",1,1-11
+1-11-12,notice@example.com,help@other.test,,Storage,"Hello Maya, Your cloud storage will be deleted. Verify your account now. ",1,1-11
+1-11-13,notice@example.com,,,Storage,"Hello Sami, Your cloud storage will be deleted. Verify your account now. http://secure.login.account.example.test/v",1,1-11
+1-11-14,notice@example.com,,,Storage,"Hello Rana, Your cloud storage will be deleted. Verify your account now. http://bank.example.com@evil.test/a",1,1-11
+1-11-15,notice@example.com,help@other.test,,Storage,"Hello Adam, Your cloud storage will be deleted. Verify your account now. http://192.0.2.7/login",1,1-11
+1-11-16,notice@example.com,,,Storage,"Hello Jana, Your cloud storage will be deleted. Verify your account now. ",1,1-11
+1-11-17,notice@example.com,,,Storage,"Hello Karim, Your cloud storage will be deleted. Verify your account now. http://192.0.2.7/login",1,1-11
+1-7-0,notice@example.com,help@other.test,,Security alert,"Hello Sara, Unusual sign in detected. Confirm your identity within 24 hours. ",1,1-7
+1-7-1,notice@example.com,,,Security alert,"Hello Omar, Unusual sign in detected. Confirm your identity within 24 hours. http://bank.example.com@evil.test/a",1,1-7
+1-7-2,notice@example.com,,,Security alert,"Hello Lina, Unusual sign in detected. Confirm your identity within 24 hours. http://secure.login.account.example.test/v",1,1-7
+1-7-3,notice@example.com,help@other.test,,Security alert,"Hello Yazan, Unusual sign in detected. Confirm your identity within 24 hours. http://bit.ly/x9",1,1-7
+1-7-4,notice@example.com,,,Security alert,"Hello Noor, Unusual sign in detected. Confirm your identity within 24 hours. ",1,1-7
+1-7-5,notice@example.com,,,Security alert,"Hello Ahmad, Unusual sign in detected. Confirm your identity within 24 hours. http://192.0.2.7/login",1,1-7
+1-7-6,notice@example.com,help@other.test,,Security alert,"Hello Rami, Unusual sign in detected. Confirm your identity within 24 hours. http://bit.ly/x9",1,1-7
+1-7-7,notice@example.com,,,Security alert,"Hello Dana, Unusual sign in detected. Confirm your identity within 24 hours. http://verify-account.test/go",1,1-7
+1-7-8,notice@example.com,,,Security alert,"Hello Zaid, Unusual sign in detected. Confirm your identity within 24 hours. ",1,1-7
+1-7-9,notice@example.com,help@other.test,,Security alert,"Hello Hala, Unusual sign in detected. Confirm your identity within 24 hours. http://bit.ly/x9",1,1-7
+1-7-10,notice@example.com,,,Security alert,"Hello Tala, Unusual sign in detected. Confirm your identity within 24 hours. http://verify-account.test/go",1,1-7
+1-7-11,notice@example.com,,,Security alert,"Hello Faris, Unusual sign in detected. Confirm your identity within 24 hours. http://192.0.2.7/login",1,1-7
+1-7-12,notice@example.com,help@other.test,,Security alert,"Hello Maya, Unusual sign in detected. Confirm your identity within 24 hours. ",1,1-7
+1-7-13,notice@example.com,,,Security alert,"Hello Sami, Unusual sign in detected. Confirm your identity within 24 hours. http://bank.example.com@evil.test/a",1,1-7
+1-7-14,notice@example.com,,,Security alert,"Hello Rana, Unusual sign in detected. Confirm your identity within 24 hours. http://192.0.2.7/login",1,1-7
+1-7-15,notice@example.com,help@other.test,,Security alert,"Hello Adam, Unusual sign in detected. Confirm your identity within 24 hours. http://bank.example.com@evil.test/a",1,1-7
+1-7-16,notice@example.com,,,Security alert,"Hello Jana, Unusual sign in detected. Confirm your identity within 24 hours. ",1,1-7
+1-7-17,notice@example.com,,,Security alert,"Hello Karim, Unusual sign in detected. Confirm your identity within 24 hours. http://bank.example.com@evil.test/a",1,1-7
+0-9-0,notice@example.com,,,Holiday,"Hello Sara, The office is closed for the holiday and reopens on Sunday. ",0,0-9
+0-9-1,notice@example.com,,,Holiday,"Hello Omar, The office is closed for the holiday and reopens on Sunday. https://example.com/help",0,0-9
+0-9-2,notice@example.com,,,Holiday,"Hello Lina, The office is closed for the holiday and reopens on Sunday. https://example.com/help",0,0-9
+0-9-3,notice@example.com,,,Holiday,"Hello Yazan, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-9-4,notice@example.com,,,Holiday,"Hello Noor, The office is closed for the holiday and reopens on Sunday. ",0,0-9
+0-9-5,notice@example.com,,,Holiday,"Hello Ahmad, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-9-6,notice@example.com,,,Holiday,"Hello Rami, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-9-7,notice@example.com,,,Holiday,"Hello Dana, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-9-8,notice@example.com,,,Holiday,"Hello Zaid, The office is closed for the holiday and reopens on Sunday. ",0,0-9
+0-9-9,notice@example.com,,,Holiday,"Hello Hala, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-9-10,notice@example.com,,,Holiday,"Hello Tala, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-9-11,notice@example.com,,,Holiday,"Hello Faris, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-9-12,notice@example.com,,,Holiday,"Hello Maya, The office is closed for the holiday and reopens on Sunday. ",0,0-9
+0-9-13,notice@example.com,,,Holiday,"Hello Sami, The office is closed for the holiday and reopens on Sunday. https://example.com/help",0,0-9
+0-9-14,notice@example.com,,,Holiday,"Hello Rana, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-9-15,notice@example.com,,,Holiday,"Hello Adam, The office is closed for the holiday and reopens on Sunday. https://example.com/help",0,0-9
+0-9-16,notice@example.com,,,Holiday,"Hello Jana, The office is closed for the holiday and reopens on Sunday. ",0,0-9
+0-9-17,notice@example.com,,,Holiday,"Hello Karim, The office is closed for the holiday and reopens on Sunday. https://portal.example.com/home",0,0-9
+0-11-0,notice@example.com,,,Sign in notice,"Hello Sara, A new sign in to your account was recorded. No action needed if it was you. ",0,0-11
+0-11-1,notice@example.com,,,Sign in notice,"Hello Omar, A new sign in to your account was recorded. No action needed if it was you. https://example.com/help",0,0-11
+0-11-2,notice@example.com,,,Sign in notice,"Hello Lina, A new sign in to your account was recorded. No action needed if it was you. https://portal.example.com/home",0,0-11
+0-11-3,notice@example.com,,,Sign in notice,"Hello Yazan, A new sign in to your account was recorded. No action needed if it was you. https://example.com/help",0,0-11
+0-11-4,notice@example.com,,,Sign in notice,"Hello Noor, A new sign in to your account was recorded. No action needed if it was you. ",0,0-11
+0-11-5,notice@example.com,,,Sign in notice,"Hello Ahmad, A new sign in to your account was recorded. No action needed if it was you. https://portal.example.com/home",0,0-11
+0-11-6,notice@example.com,,,Sign in notice,"Hello Rami, A new sign in to your account was recorded. No action needed if it was you. https://portal.example.com/home",0,0-11
+0-11-7,notice@example.com,,,Sign in notice,"Hello Dana, A new sign in to your account was recorded. No action needed if it was you. https://portal.example.com/home",0,0-11
+0-11-8,notice@example.com,,,Sign in notice,"Hello Zaid, A new sign in to your account was recorded. No action needed if it was you. ",0,0-11
+0-11-9,notice@example.com,,,Sign in notice,"Hello Hala, A new sign in to your account was recorded. No action needed if it was you. https://portal.example.com/home",0,0-11
+0-11-10,notice@example.com,,,Sign in notice,"Hello Tala, A new sign in to your account was recorded. No action needed if it was you. https://example.com/help",0,0-11
+0-11-11,notice@example.com,,,Sign in notice,"Hello Faris, A new sign in to your account was recorded. No action needed if it was you. https://portal.example.com/home",0,0-11
+0-11-12,notice@example.com,,,Sign in notice,"Hello Maya, A new sign in to your account was recorded. No action needed if it was you. ",0,0-11
+0-11-13,notice@example.com,,,Sign in notice,"Hello Sami, A new sign in to your account was recorded. No action needed if it was you. https://example.com/help",0,0-11
+0-11-14,notice@example.com,,,Sign in notice,"Hello Rana, A new sign in to your account was recorded. No action needed if it was you. https://example.com/help",0,0-11
+0-11-15,notice@example.com,,,Sign in notice,"Hello Adam, A new sign in to your account was recorded. No action needed if it was you. https://example.com/help",0,0-11
+0-11-16,notice@example.com,,,Sign in notice,"Hello Jana, A new sign in to your account was recorded. No action needed if it was you. ",0,0-11
+0-11-17,notice@example.com,,,Sign in notice,"Hello Karim, A new sign in to your account was recorded. No action needed if it was you. https://portal.example.com/home",0,0-11

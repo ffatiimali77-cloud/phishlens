@@ -1,0 +1,73 @@
+id,from,reply_to,return_path,subject,body,label,group
+1-10-0,notice@example.com,help@other.test,,Scholarship,"Hello Sara, You were selected for a scholarship. Enter your student password to accept. ",1,1-10
+1-10-1,notice@example.com,,,Scholarship,"Hello Omar, You were selected for a scholarship. Enter your student password to accept. http://bank.example.com@evil.test/a",1,1-10
+1-10-2,notice@example.com,,,Scholarship,"Hello Lina, You were selected for a scholarship. Enter your student password to accept. http://bit.ly/x9",1,1-10
+1-10-3,notice@example.com,help@other.test,,Scholarship,"Hello Yazan, You were selected for a scholarship. Enter your student password to accept. http://verify-account.test/go",1,1-10
+1-10-4,notice@example.com,,,Scholarship,"Hello Noor, You were selected for a scholarship. Enter your student password to accept. ",1,1-10
+1-10-5,notice@example.com,,,Scholarship,"Hello Ahmad, You were selected for a scholarship. Enter your student password to accept. http://192.0.2.7/login",1,1-10
+1-10-6,notice@example.com,help@other.test,,Scholarship,"Hello Rami, You were selected for a scholarship. Enter your student password to accept. http://secure.login.account.example.test/v",1,1-10
+1-10-7,notice@example.com,,,Scholarship,"Hello Dana, You were selected for a scholarship. Enter your student password to accept. http://verify-account.test/go",1,1-10
+1-10-8,notice@example.com,,,Scholarship,"Hello Zaid, You were selected for a scholarship. Enter your student password to accept. ",1,1-10
+1-10-9,notice@example.com,help@other.test,,Scholarship,"Hello Hala, You were selected for a scholarship. Enter your student password to accept. http://secure.login.account.example.test/v",1,1-10
+1-10-10,notice@example.com,,,Scholarship,"Hello Tala, You were selected for a scholarship. Enter your student password to accept. http://secure.login.account.example.test/v",1,1-10
+1-10-11,notice@example.com,,,Scholarship,"Hello Faris, You were selected for a scholarship. Enter your student password to accept. http://secure.login.account.example.test/v",1,1-10
+1-10-12,notice@example.com,help@other.test,,Scholarship,"Hello Maya, You were selected for a scholarship. Enter your student password to accept. ",1,1-10
+1-10-13,notice@example.com,,,Scholarship,"Hello Sami, You were selected for a scholarship. Enter your student password to accept. http://secure.login.account.example.test/v",1,1-10
+1-10-14,notice@example.com,,,Scholarship,"Hello Rana, You were selected for a scholarship. Enter your student password to accept. http://secure.login.account.example.test/v",1,1-10
+1-10-15,notice@example.com,help@other.test,,Scholarship,"Hello Adam, You were selected for a scholarship. Enter your student password to accept. http://192.0.2.7/login",1,1-10
+1-10-16,notice@example.com,,,Scholarship,"Hello Jana, You were selected for a scholarship. Enter your student password to accept. ",1,1-10
+1-10-17,notice@example.com,,,Scholarship,"Hello Karim, You were selected for a scholarship. Enter your student password to accept. http://192.0.2.7/login",1,1-10
+1-3-0,notice@example.com,help@other.test,,Parcel fee,"Hello Sara, Your parcel is held. Pay the small customs fee to release it. ",1,1-3
+1-3-1,notice@example.com,,,Parcel fee,"Hello Omar, Your parcel is held. Pay the small customs fee to release it. http://secure.login.account.example.test/v",1,1-3
+1-3-2,notice@example.com,,,Parcel fee,"Hello Lina, Your parcel is held. Pay the small customs fee to release it. http://bit.ly/x9",1,1-3
+1-3-3,notice@example.com,help@other.test,,Parcel fee,"Hello Yazan, Your parcel is held. Pay the small customs fee to release it. http://192.0.2.7/login",1,1-3
+1-3-4,notice@example.com,,,Parcel fee,"Hello Noor, Your parcel is held. Pay the small customs fee to release it. ",1,1-3
+1-3-5,notice@example.com,,,Parcel fee,"Hello Ahmad, Your parcel is held. Pay the small customs fee to release it. http://verify-account.test/go",1,1-3
+1-3-6,notice@example.com,help@other.test,,Parcel fee,"Hello Rami, Your parcel is held. Pay the small customs fee to release it. http://192.0.2.7/login",1,1-3
+1-3-7,notice@example.com,,,Parcel fee,"Hello Dana, Your parcel is held. Pay the small customs fee to release it. http://192.0.2.7/login",1,1-3
+1-3-8,notice@example.com,,,Parcel fee,"Hello Zaid, Your parcel is held. Pay the small customs fee to release it. ",1,1-3
+1-3-9,notice@example.com,help@other.test,,Parcel fee,"Hello Hala, Your parcel is held. Pay the small customs fee to release it. http://verify-account.test/go",1,1-3
+1-3-10,notice@example.com,,,Parcel fee,"Hello Tala, Your parcel is held. Pay the small customs fee to release it. http://bit.ly/x9",1,1-3
+1-3-11,notice@example.com,,,Parcel fee,"Hello Faris, Your parcel is held. Pay the small customs fee to release it. http://verify-account.test/go",1,1-3
+1-3-12,notice@example.com,help@other.test,,Parcel fee,"Hello Maya, Your parcel is held. Pay the small customs fee to release it. ",1,1-3
+1-3-13,notice@example.com,,,Parcel fee,"Hello Sami, Your parcel is held. Pay the small customs fee to release it. http://bank.example.com@evil.test/a",1,1-3
+1-3-14,notice@example.com,,,Parcel fee,"Hello Rana, Your parcel is held. Pay the small customs fee to release it. http://verify-account.test/go",1,1-3
+1-3-15,notice@example.com,help@other.test,,Parcel fee,"Hello Adam, Your parcel is held. Pay the small customs fee to release it. http://192.0.2.7/login",1,1-3
+1-3-16,notice@example.com,,,Parcel fee,"Hello Jana, Your parcel is held. Pay the small customs fee to release it. ",1,1-3
+1-3-17,notice@example.com,,,Parcel fee,"Hello Karim, Your parcel is held. Pay the small customs fee to release it. http://bit.ly/x9",1,1-3
+0-6-0,notice@example.com,,,Maintenance,"Hello Sara, The system will be down for planned maintenance on Friday night. ",0,0-6
+0-6-1,notice@example.com,,,Maintenance,"Hello Omar, The system will be down for planned maintenance on Friday night. https://example.com/help",0,0-6
+0-6-2,notice@example.com,,,Maintenance,"Hello Lina, The system will be down for planned maintenance on Friday night. https://portal.example.com/home",0,0-6
+0-6-3,notice@example.com,,,Maintenance,"Hello Yazan, The system will be down for planned maintenance on Friday night. https://portal.example.com/home",0,0-6
+0-6-4,notice@example.com,,,Maintenance,"Hello Noor, The system will be down for planned maintenance on Friday night. ",0,0-6
+0-6-5,notice@example.com,,,Maintenance,"Hello Ahmad, The system will be down for planned maintenance on Friday night. https://portal.example.com/home",0,0-6
+0-6-6,notice@example.com,,,Maintenance,"Hello Rami, The system will be down for planned maintenance on Friday night. https://portal.example.com/home",0,0-6
+0-6-7,notice@example.com,,,Maintenance,"Hello Dana, The system will be down for planned maintenance on Friday night. https://example.com/help",0,0-6
+0-6-8,notice@example.com,,,Maintenance,"Hello Zaid, The system will be down for planned maintenance on Friday night. ",0,0-6
+0-6-9,notice@example.com,,,Maintenance,"Hello Hala, The system will be down for planned maintenance on Friday night. https://portal.example.com/home",0,0-6
+0-6-10,notice@example.com,,,Maintenance,"Hello Tala, The system will be down for planned maintenance on Friday night. https://portal.example.com/home",0,0-6
+0-6-11,notice@example.com,,,Maintenance,"Hello Faris, The system will be down for planned maintenance on Friday night. https://example.com/help",0,0-6
+0-6-12,notice@example.com,,,Maintenance,"Hello Maya, The system will be down for planned maintenance on Friday night. ",0,0-6
+0-6-13,notice@example.com,,,Maintenance,"Hello Sami, The system will be down for planned maintenance on Friday night. https://example.com/help",0,0-6
+0-6-14,notice@example.com,,,Maintenance,"Hello Rana, The system will be down for planned maintenance on Friday night. https://example.com/help",0,0-6
+0-6-15,notice@example.com,,,Maintenance,"Hello Adam, The system will be down for planned maintenance on Friday night. https://example.com/help",0,0-6
+0-6-16,notice@example.com,,,Maintenance,"Hello Jana, The system will be down for planned maintenance on Friday night. ",0,0-6
+0-6-17,notice@example.com,,,Maintenance,"Hello Karim, The system will be down for planned maintenance on Friday night. https://example.com/help",0,0-6
+0-0-0,notice@example.com,,,Meeting,"Hello Sara, The team meeting moved to Sunday. The agenda is in the shared folder. ",0,0-0
+0-0-1,notice@example.com,,,Meeting,"Hello Omar, The team meeting moved to Sunday. The agenda is in the shared folder. https://portal.example.com/home",0,0-0
+0-0-2,notice@example.com,,,Meeting,"Hello Lina, The team meeting moved to Sunday. The agenda is in the shared folder. https://example.com/help",0,0-0
+0-0-3,notice@example.com,,,Meeting,"Hello Yazan, The team meeting moved to Sunday. The agenda is in the shared folder. https://portal.example.com/home",0,0-0
+0-0-4,notice@example.com,,,Meeting,"Hello Noor, The team meeting moved to Sunday. The agenda is in the shared folder. ",0,0-0
+0-0-5,notice@example.com,,,Meeting,"Hello Ahmad, The team meeting moved to Sunday. The agenda is in the shared folder. https://example.com/help",0,0-0
+0-0-6,notice@example.com,,,Meeting,"Hello Rami, The team meeting moved to Sunday. The agenda is in the shared folder. https://portal.example.com/home",0,0-0
+0-0-7,notice@example.com,,,Meeting,"Hello Dana, The team meeting moved to Sunday. The agenda is in the shared folder. https://example.com/help",0,0-0
+0-0-8,notice@example.com,,,Meeting,"Hello Zaid, The team meeting moved to Sunday. The agenda is in the shared folder. ",0,0-0
+0-0-9,notice@example.com,,,Meeting,"Hello Hala, The team meeting moved to Sunday. The agenda is in the shared folder. https://portal.example.com/home",0,0-0
+0-0-10,notice@example.com,,,Meeting,"Hello Tala, The team meeting moved to Sunday. The agenda is in the shared folder. https://example.com/help",0,0-0
+0-0-11,notice@example.com,,,Meeting,"Hello Faris, The team meeting moved to Sunday. The agenda is in the shared folder. https://portal.example.com/home",0,0-0
+0-0-12,notice@example.com,,,Meeting,"Hello Maya, The team meeting moved to Sunday. The agenda is in the shared folder. ",0,0-0
+0-0-13,notice@example.com,,,Meeting,"Hello Sami, The team meeting moved to Sunday. The agenda is in the shared folder. https://portal.example.com/home",0,0-0
+0-0-14,notice@example.com,,,Meeting,"Hello Rana, The team meeting moved to Sunday. The agenda is in the shared folder. https://example.com/help",0,0-0
+0-0-15,notice@example.com,,,Meeting,"Hello Adam, The team meeting moved to Sunday. The agenda is in the shared folder. https://portal.example.com/home",0,0-0
+0-0-16,notice@example.com,,,Meeting,"Hello Jana, The team meeting moved to Sunday. The agenda is in the shared folder. ",0,0-0
+0-0-17,notice@example.com,,,Meeting,"Hello Karim, The team meeting moved to Sunday. The agenda is in the shared folder. https://portal.example.com/home",0,0-0

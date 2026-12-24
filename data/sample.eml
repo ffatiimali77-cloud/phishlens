@@ -1,0 +1,6 @@
+From: Support <support@example.com>
+Reply-To: help@evil.test
+Subject: Account locked
+Content-Type: text/html
+
+<p>Verify your password now: <a href="http://192.0.2.7/login">www.example.com</a></p>

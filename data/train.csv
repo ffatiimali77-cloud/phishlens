@@ -1,0 +1,289 @@
+id,from,reply_to,return_path,subject,body,label,group
+1-5-0,notice@example.com,help@other.test,,Tax refund,"Hello Sara, A tax refund is waiting. Submit your bank details to receive it. ",1,1-5
+1-5-1,notice@example.com,,,Tax refund,"Hello Omar, A tax refund is waiting. Submit your bank details to receive it. http://192.0.2.7/login",1,1-5
+1-5-2,notice@example.com,,,Tax refund,"Hello Lina, A tax refund is waiting. Submit your bank details to receive it. http://secure.login.account.example.test/v",1,1-5
+1-5-3,notice@example.com,help@other.test,,Tax refund,"Hello Yazan, A tax refund is waiting. Submit your bank details to receive it. http://secure.login.account.example.test/v",1,1-5
+1-5-4,notice@example.com,,,Tax refund,"Hello Noor, A tax refund is waiting. Submit your bank details to receive it. ",1,1-5
+1-5-5,notice@example.com,,,Tax refund,"Hello Ahmad, A tax refund is waiting. Submit your bank details to receive it. http://bit.ly/x9",1,1-5
+1-5-6,notice@example.com,help@other.test,,Tax refund,"Hello Rami, A tax refund is waiting. Submit your bank details to receive it. http://192.0.2.7/login",1,1-5
+1-5-7,notice@example.com,,,Tax refund,"Hello Dana, A tax refund is waiting. Submit your bank details to receive it. http://verify-account.test/go",1,1-5
+1-5-8,notice@example.com,,,Tax refund,"Hello Zaid, A tax refund is waiting. Submit your bank details to receive it. ",1,1-5
+1-5-9,notice@example.com,help@other.test,,Tax refund,"Hello Hala, A tax refund is waiting. Submit your bank details to receive it. http://192.0.2.7/login",1,1-5
+1-5-10,notice@example.com,,,Tax refund,"Hello Tala, A tax refund is waiting. Submit your bank details to receive it. http://verify-account.test/go",1,1-5
+1-5-11,notice@example.com,,,Tax refund,"Hello Faris, A tax refund is waiting. Submit your bank details to receive it. http://192.0.2.7/login",1,1-5
+1-5-12,notice@example.com,help@other.test,,Tax refund,"Hello Maya, A tax refund is waiting. Submit your bank details to receive it. ",1,1-5
+1-5-13,notice@example.com,,,Tax refund,"Hello Sami, A tax refund is waiting. Submit your bank details to receive it. http://verify-account.test/go",1,1-5
+1-5-14,notice@example.com,,,Tax refund,"Hello Rana, A tax refund is waiting. Submit your bank details to receive it. http://192.0.2.7/login",1,1-5
+1-5-15,notice@example.com,help@other.test,,Tax refund,"Hello Adam, A tax refund is waiting. Submit your bank details to receive it. http://verify-account.test/go",1,1-5
+1-5-16,notice@example.com,,,Tax refund,"Hello Jana, A tax refund is waiting. Submit your bank details to receive it. ",1,1-5
+1-5-17,notice@example.com,,,Tax refund,"Hello Karim, A tax refund is waiting. Submit your bank details to receive it. http://secure.login.account.example.test/v",1,1-5
+1-2-0,notice@example.com,help@other.test,,Prize,"Hello Sara, You won a gift card. Claim your reward before it expires. ",1,1-2
+1-2-1,notice@example.com,,,Prize,"Hello Omar, You won a gift card. Claim your reward before it expires. http://bit.ly/x9",1,1-2
+1-2-2,notice@example.com,,,Prize,"Hello Lina, You won a gift card. Claim your reward before it expires. http://192.0.2.7/login",1,1-2
+1-2-3,notice@example.com,help@other.test,,Prize,"Hello Yazan, You won a gift card. Claim your reward before it expires. http://verify-account.test/go",1,1-2
+1-2-4,notice@example.com,,,Prize,"Hello Noor, You won a gift card. Claim your reward before it expires. ",1,1-2
+1-2-5,notice@example.com,,,Prize,"Hello Ahmad, You won a gift card. Claim your reward before it expires. http://bank.example.com@evil.test/a",1,1-2
+1-2-6,notice@example.com,help@other.test,,Prize,"Hello Rami, You won a gift card. Claim your reward before it expires. http://secure.login.account.example.test/v",1,1-2
+1-2-7,notice@example.com,,,Prize,"Hello Dana, You won a gift card. Claim your reward before it expires. http://bit.ly/x9",1,1-2
+1-2-8,notice@example.com,,,Prize,"Hello Zaid, You won a gift card. Claim your reward before it expires. ",1,1-2
+1-2-9,notice@example.com,help@other.test,,Prize,"Hello Hala, You won a gift card. Claim your reward before it expires. http://192.0.2.7/login",1,1-2
+1-2-10,notice@example.com,,,Prize,"Hello Tala, You won a gift card. Claim your reward before it expires. http://verify-account.test/go",1,1-2
+1-2-11,notice@example.com,,,Prize,"Hello Faris, You won a gift card. Claim your reward before it expires. http://bank.example.com@evil.test/a",1,1-2
+1-2-12,notice@example.com,help@other.test,,Prize,"Hello Maya, You won a gift card. Claim your reward before it expires. ",1,1-2
+1-2-13,notice@example.com,,,Prize,"Hello Sami, You won a gift card. Claim your reward before it expires. http://bit.ly/x9",1,1-2
+1-2-14,notice@example.com,,,Prize,"Hello Rana, You won a gift card. Claim your reward before it expires. http://192.0.2.7/login",1,1-2
+1-2-15,notice@example.com,help@other.test,,Prize,"Hello Adam, You won a gift card. Claim your reward before it expires. http://verify-account.test/go",1,1-2
+1-2-16,notice@example.com,,,Prize,"Hello Jana, You won a gift card. Claim your reward before it expires. ",1,1-2
+1-2-17,notice@example.com,,,Prize,"Hello Karim, You won a gift card. Claim your reward before it expires. http://bit.ly/x9",1,1-2
+1-6-0,notice@example.com,help@other.test,,Salary update,"Hello Sara, HR changed the payroll system. Confirm your login to get your salary. ",1,1-6
+1-6-1,notice@example.com,,,Salary update,"Hello Omar, HR changed the payroll system. Confirm your login to get your salary. http://192.0.2.7/login",1,1-6
+1-6-2,notice@example.com,,,Salary update,"Hello Lina, HR changed the payroll system. Confirm your login to get your salary. http://verify-account.test/go",1,1-6
+1-6-3,notice@example.com,help@other.test,,Salary update,"Hello Yazan, HR changed the payroll system. Confirm your login to get your salary. http://192.0.2.7/login",1,1-6
+1-6-4,notice@example.com,,,Salary update,"Hello Noor, HR changed the payroll system. Confirm your login to get your salary. ",1,1-6
+1-6-5,notice@example.com,,,Salary update,"Hello Ahmad, HR changed the payroll system. Confirm your login to get your salary. http://192.0.2.7/login",1,1-6
+1-6-6,notice@example.com,help@other.test,,Salary update,"Hello Rami, HR changed the payroll system. Confirm your login to get your salary. http://verify-account.test/go",1,1-6
+1-6-7,notice@example.com,,,Salary update,"Hello Dana, HR changed the payroll system. Confirm your login to get your salary. http://bit.ly/x9",1,1-6
+1-6-8,notice@example.com,,,Salary update,"Hello Zaid, HR changed the payroll system. Confirm your login to get your salary. ",1,1-6
+1-6-9,notice@example.com,help@other.test,,Salary update,"Hello Hala, HR changed the payroll system. Confirm your login to get your salary. http://verify-account.test/go",1,1-6
+1-6-10,notice@example.com,,,Salary update,"Hello Tala, HR changed the payroll system. Confirm your login to get your salary. http://secure.login.account.example.test/v",1,1-6
+1-6-11,notice@example.com,,,Salary update,"Hello Faris, HR changed the payroll system. Confirm your login to get your salary. http://bank.example.com@evil.test/a",1,1-6
+1-6-12,notice@example.com,help@other.test,,Salary update,"Hello Maya, HR changed the payroll system. Confirm your login to get your salary. ",1,1-6
+1-6-13,notice@example.com,,,Salary update,"Hello Sami, HR changed the payroll system. Confirm your login to get your salary. http://verify-account.test/go",1,1-6
+1-6-14,notice@example.com,,,Salary update,"Hello Rana, HR changed the payroll system. Confirm your login to get your salary. http://secure.login.account.example.test/v",1,1-6
+1-6-15,notice@example.com,help@other.test,,Salary update,"Hello Adam, HR changed the payroll system. Confirm your login to get your salary. http://bank.example.com@evil.test/a",1,1-6
+1-6-16,notice@example.com,,,Salary update,"Hello Jana, HR changed the payroll system. Confirm your login to get your salary. ",1,1-6
+1-6-17,notice@example.com,,,Salary update,"Hello Karim, HR changed the payroll system. Confirm your login to get your salary. http://bit.ly/x9",1,1-6
+1-0-0,notice@example.com,help@other.test,,Account locked,"Hello Sara, Your account is locked. Verify your password now to restore access. ",1,1-0
+1-0-1,notice@example.com,,,Account locked,"Hello Omar, Your account is locked. Verify your password now to restore access. http://bit.ly/x9",1,1-0
+1-0-2,notice@example.com,,,Account locked,"Hello Lina, Your account is locked. Verify your password now to restore access. http://192.0.2.7/login",1,1-0
+1-0-3,notice@example.com,help@other.test,,Account locked,"Hello Yazan, Your account is locked. Verify your password now to restore access. http://verify-account.test/go",1,1-0
+1-0-4,notice@example.com,,,Account locked,"Hello Noor, Your account is locked. Verify your password now to restore access. ",1,1-0
+1-0-5,notice@example.com,,,Account locked,"Hello Ahmad, Your account is locked. Verify your password now to restore access. http://verify-account.test/go",1,1-0
+1-0-6,notice@example.com,help@other.test,,Account locked,"Hello Rami, Your account is locked. Verify your password now to restore access. http://secure.login.account.example.test/v",1,1-0
+1-0-7,notice@example.com,,,Account locked,"Hello Dana, Your account is locked. Verify your password now to restore access. http://bank.example.com@evil.test/a",1,1-0
+1-0-8,notice@example.com,,,Account locked,"Hello Zaid, Your account is locked. Verify your password now to restore access. ",1,1-0
+1-0-9,notice@example.com,help@other.test,,Account locked,"Hello Hala, Your account is locked. Verify your password now to restore access. http://bank.example.com@evil.test/a",1,1-0
+1-0-10,notice@example.com,,,Account locked,"Hello Tala, Your account is locked. Verify your password now to restore access. http://verify-account.test/go",1,1-0
+1-0-11,notice@example.com,,,Account locked,"Hello Faris, Your account is locked. Verify your password now to restore access. http://192.0.2.7/login",1,1-0
+1-0-12,notice@example.com,help@other.test,,Account locked,"Hello Maya, Your account is locked. Verify your password now to restore access. ",1,1-0
+1-0-13,notice@example.com,,,Account locked,"Hello Sami, Your account is locked. Verify your password now to restore access. http://verify-account.test/go",1,1-0
+1-0-14,notice@example.com,,,Account locked,"Hello Rana, Your account is locked. Verify your password now to restore access. http://secure.login.account.example.test/v",1,1-0
+1-0-15,notice@example.com,help@other.test,,Account locked,"Hello Adam, Your account is locked. Verify your password now to restore access. http://bit.ly/x9",1,1-0
+1-0-16,notice@example.com,,,Account locked,"Hello Jana, Your account is locked. Verify your password now to restore access. ",1,1-0
+1-0-17,notice@example.com,,,Account locked,"Hello Karim, Your account is locked. Verify your password now to restore access. http://bit.ly/x9",1,1-0
+1-1-0,notice@example.com,help@other.test,,Urgent payment,"Hello Sara, Your payment failed. Update your card today or service stops. ",1,1-1
+1-1-1,notice@example.com,,,Urgent payment,"Hello Omar, Your payment failed. Update your card today or service stops. http://secure.login.account.example.test/v",1,1-1
+1-1-2,notice@example.com,,,Urgent payment,"Hello Lina, Your payment failed. Update your card today or service stops. http://192.0.2.7/login",1,1-1
+1-1-3,notice@example.com,help@other.test,,Urgent payment,"Hello Yazan, Your payment failed. Update your card today or service stops. http://192.0.2.7/login",1,1-1
+1-1-4,notice@example.com,,,Urgent payment,"Hello Noor, Your payment failed. Update your card today or service stops. ",1,1-1
+1-1-5,notice@example.com,,,Urgent payment,"Hello Ahmad, Your payment failed. Update your card today or service stops. http://verify-account.test/go",1,1-1
+1-1-6,notice@example.com,help@other.test,,Urgent payment,"Hello Rami, Your payment failed. Update your card today or service stops. http://bank.example.com@evil.test/a",1,1-1
+1-1-7,notice@example.com,,,Urgent payment,"Hello Dana, Your payment failed. Update your card today or service stops. http://bank.example.com@evil.test/a",1,1-1
+1-1-8,notice@example.com,,,Urgent payment,"Hello Zaid, Your payment failed. Update your card today or service stops. ",1,1-1
+1-1-9,notice@example.com,help@other.test,,Urgent payment,"Hello Hala, Your payment failed. Update your card today or service stops. http://verify-account.test/go",1,1-1
+1-1-10,notice@example.com,,,Urgent payment,"Hello Tala, Your payment failed. Update your card today or service stops. http://secure.login.account.example.test/v",1,1-1
+1-1-11,notice@example.com,,,Urgent payment,"Hello Faris, Your payment failed. Update your card today or service stops. http://verify-account.test/go",1,1-1
+1-1-12,notice@example.com,help@other.test,,Urgent payment,"Hello Maya, Your payment failed. Update your card today or service stops. ",1,1-1
+1-1-13,notice@example.com,,,Urgent payment,"Hello Sami, Your payment failed. Update your card today or service stops. http://192.0.2.7/login",1,1-1
+1-1-14,notice@example.com,,,Urgent payment,"Hello Rana, Your payment failed. Update your card today or service stops. http://192.0.2.7/login",1,1-1
+1-1-15,notice@example.com,help@other.test,,Urgent payment,"Hello Adam, Your payment failed. Update your card today or service stops. http://bank.example.com@evil.test/a",1,1-1
+1-1-16,notice@example.com,,,Urgent payment,"Hello Jana, Your payment failed. Update your card today or service stops. ",1,1-1
+1-1-17,notice@example.com,,,Urgent payment,"Hello Karim, Your payment failed. Update your card today or service stops. http://192.0.2.7/login",1,1-1
+1-9-0,notice@example.com,help@other.test,,CEO request,"Hello Sara, I am in a meeting and need gift cards urgently. Reply with the codes. ",1,1-9
+1-9-1,notice@example.com,,,CEO request,"Hello Omar, I am in a meeting and need gift cards urgently. Reply with the codes. http://bank.example.com@evil.test/a",1,1-9
+1-9-2,notice@example.com,,,CEO request,"Hello Lina, I am in a meeting and need gift cards urgently. Reply with the codes. http://verify-account.test/go",1,1-9
+1-9-3,notice@example.com,help@other.test,,CEO request,"Hello Yazan, I am in a meeting and need gift cards urgently. Reply with the codes. http://secure.login.account.example.test/v",1,1-9
+1-9-4,notice@example.com,,,CEO request,"Hello Noor, I am in a meeting and need gift cards urgently. Reply with the codes. ",1,1-9
+1-9-5,notice@example.com,,,CEO request,"Hello Ahmad, I am in a meeting and need gift cards urgently. Reply with the codes. http://secure.login.account.example.test/v",1,1-9
+1-9-6,notice@example.com,help@other.test,,CEO request,"Hello Rami, I am in a meeting and need gift cards urgently. Reply with the codes. http://bank.example.com@evil.test/a",1,1-9
+1-9-7,notice@example.com,,,CEO request,"Hello Dana, I am in a meeting and need gift cards urgently. Reply with the codes. http://192.0.2.7/login",1,1-9
+1-9-8,notice@example.com,,,CEO request,"Hello Zaid, I am in a meeting and need gift cards urgently. Reply with the codes. ",1,1-9
+1-9-9,notice@example.com,help@other.test,,CEO request,"Hello Hala, I am in a meeting and need gift cards urgently. Reply with the codes. http://bank.example.com@evil.test/a",1,1-9
+1-9-10,notice@example.com,,,CEO request,"Hello Tala, I am in a meeting and need gift cards urgently. Reply with the codes. http://bit.ly/x9",1,1-9
+1-9-11,notice@example.com,,,CEO request,"Hello Faris, I am in a meeting and need gift cards urgently. Reply with the codes. http://verify-account.test/go",1,1-9
+1-9-12,notice@example.com,help@other.test,,CEO request,"Hello Maya, I am in a meeting and need gift cards urgently. Reply with the codes. ",1,1-9
+1-9-13,notice@example.com,,,CEO request,"Hello Sami, I am in a meeting and need gift cards urgently. Reply with the codes. http://secure.login.account.example.test/v",1,1-9
+1-9-14,notice@example.com,,,CEO request,"Hello Rana, I am in a meeting and need gift cards urgently. Reply with the codes. http://192.0.2.7/login",1,1-9
+1-9-15,notice@example.com,help@other.test,,CEO request,"Hello Adam, I am in a meeting and need gift cards urgently. Reply with the codes. http://bit.ly/x9",1,1-9
+1-9-16,notice@example.com,,,CEO request,"Hello Jana, I am in a meeting and need gift cards urgently. Reply with the codes. ",1,1-9
+1-9-17,notice@example.com,,,CEO request,"Hello Karim, I am in a meeting and need gift cards urgently. Reply with the codes. http://bit.ly/x9",1,1-9
+1-4-0,notice@example.com,help@other.test,,Mailbox full,"Hello Sara, Your mailbox is full. Sign in immediately to keep receiving mail. ",1,1-4
+1-4-1,notice@example.com,,,Mailbox full,"Hello Omar, Your mailbox is full. Sign in immediately to keep receiving mail. http://secure.login.account.example.test/v",1,1-4
+1-4-2,notice@example.com,,,Mailbox full,"Hello Lina, Your mailbox is full. Sign in immediately to keep receiving mail. http://secure.login.account.example.test/v",1,1-4
+1-4-3,notice@example.com,help@other.test,,Mailbox full,"Hello Yazan, Your mailbox is full. Sign in immediately to keep receiving mail. http://secure.login.account.example.test/v",1,1-4
+1-4-4,notice@example.com,,,Mailbox full,"Hello Noor, Your mailbox is full. Sign in immediately to keep receiving mail. ",1,1-4
+1-4-5,notice@example.com,,,Mailbox full,"Hello Ahmad, Your mailbox is full. Sign in immediately to keep receiving mail. http://bit.ly/x9",1,1-4
+1-4-6,notice@example.com,help@other.test,,Mailbox full,"Hello Rami, Your mailbox is full. Sign in immediately to keep receiving mail. http://secure.login.account.example.test/v",1,1-4
+1-4-7,notice@example.com,,,Mailbox full,"Hello Dana, Your mailbox is full. Sign in immediately to keep receiving mail. http://secure.login.account.example.test/v",1,1-4
+1-4-8,notice@example.com,,,Mailbox full,"Hello Zaid, Your mailbox is full. Sign in immediately to keep receiving mail. ",1,1-4
+1-4-9,notice@example.com,help@other.test,,Mailbox full,"Hello Hala, Your mailbox is full. Sign in immediately to keep receiving mail. http://bank.example.com@evil.test/a",1,1-4
+1-4-10,notice@example.com,,,Mailbox full,"Hello Tala, Your mailbox is full. Sign in immediately to keep receiving mail. http://bit.ly/x9",1,1-4
+1-4-11,notice@example.com,,,Mailbox full,"Hello Faris, Your mailbox is full. Sign in immediately to keep receiving mail. http://secure.login.account.example.test/v",1,1-4
+1-4-12,notice@example.com,help@other.test,,Mailbox full,"Hello Maya, Your mailbox is full. Sign in immediately to keep receiving mail. ",1,1-4
+1-4-13,notice@example.com,,,Mailbox full,"Hello Sami, Your mailbox is full. Sign in immediately to keep receiving mail. http://bank.example.com@evil.test/a",1,1-4
+1-4-14,notice@example.com,,,Mailbox full,"Hello Rana, Your mailbox is full. Sign in immediately to keep receiving mail. http://secure.login.account.example.test/v",1,1-4
+1-4-15,notice@example.com,help@other.test,,Mailbox full,"Hello Adam, Your mailbox is full. Sign in immediately to keep receiving mail. http://bank.example.com@evil.test/a",1,1-4
+1-4-16,notice@example.com,,,Mailbox full,"Hello Jana, Your mailbox is full. Sign in immediately to keep receiving mail. ",1,1-4
+1-4-17,notice@example.com,,,Mailbox full,"Hello Karim, Your mailbox is full. Sign in immediately to keep receiving mail. http://bit.ly/x9",1,1-4
+1-8-0,notice@example.com,help@other.test,,Invoice,"Hello Sara, An overdue invoice is attached. Review it now to avoid penalties. ",1,1-8
+1-8-1,notice@example.com,,,Invoice,"Hello Omar, An overdue invoice is attached. Review it now to avoid penalties. http://192.0.2.7/login",1,1-8
+1-8-2,notice@example.com,,,Invoice,"Hello Lina, An overdue invoice is attached. Review it now to avoid penalties. http://bit.ly/x9",1,1-8
+1-8-3,notice@example.com,help@other.test,,Invoice,"Hello Yazan, An overdue invoice is attached. Review it now to avoid penalties. http://bit.ly/x9",1,1-8
+1-8-4,notice@example.com,,,Invoice,"Hello Noor, An overdue invoice is attached. Review it now to avoid penalties. ",1,1-8
+1-8-5,notice@example.com,,,Invoice,"Hello Ahmad, An overdue invoice is attached. Review it now to avoid penalties. http://bit.ly/x9",1,1-8
+1-8-6,notice@example.com,help@other.test,,Invoice,"Hello Rami, An overdue invoice is attached. Review it now to avoid penalties. http://192.0.2.7/login",1,1-8
+1-8-7,notice@example.com,,,Invoice,"Hello Dana, An overdue invoice is attached. Review it now to avoid penalties. http://secure.login.account.example.test/v",1,1-8
+1-8-8,notice@example.com,,,Invoice,"Hello Zaid, An overdue invoice is attached. Review it now to avoid penalties. ",1,1-8
+1-8-9,notice@example.com,help@other.test,,Invoice,"Hello Hala, An overdue invoice is attached. Review it now to avoid penalties. http://bit.ly/x9",1,1-8
+1-8-10,notice@example.com,,,Invoice,"Hello Tala, An overdue invoice is attached. Review it now to avoid penalties. http://bank.example.com@evil.test/a",1,1-8
+1-8-11,notice@example.com,,,Invoice,"Hello Faris, An overdue invoice is attached. Review it now to avoid penalties. http://bank.example.com@evil.test/a",1,1-8
+1-8-12,notice@example.com,help@other.test,,Invoice,"Hello Maya, An overdue invoice is attached. Review it now to avoid penalties. ",1,1-8
+1-8-13,notice@example.com,,,Invoice,"Hello Sami, An overdue invoice is attached. Review it now to avoid penalties. http://bit.ly/x9",1,1-8
+1-8-14,notice@example.com,,,Invoice,"Hello Rana, An overdue invoice is attached. Review it now to avoid penalties. http://secure.login.account.example.test/v",1,1-8
+1-8-15,notice@example.com,help@other.test,,Invoice,"Hello Adam, An overdue invoice is attached. Review it now to avoid penalties. http://verify-account.test/go",1,1-8
+1-8-16,notice@example.com,,,Invoice,"Hello Jana, An overdue invoice is attached. Review it now to avoid penalties. ",1,1-8
+1-8-17,notice@example.com,,,Invoice,"Hello Karim, An overdue invoice is attached. Review it now to avoid penalties. http://verify-account.test/go",1,1-8
+0-2-0,notice@example.com,,,Order shipped,"Hello Sara, Your order has shipped and should arrive this week. ",0,0-2
+0-2-1,notice@example.com,,,Order shipped,"Hello Omar, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-2-2,notice@example.com,,,Order shipped,"Hello Lina, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-2-3,notice@example.com,,,Order shipped,"Hello Yazan, Your order has shipped and should arrive this week. https://portal.example.com/home",0,0-2
+0-2-4,notice@example.com,,,Order shipped,"Hello Noor, Your order has shipped and should arrive this week. ",0,0-2
+0-2-5,notice@example.com,,,Order shipped,"Hello Ahmad, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-2-6,notice@example.com,,,Order shipped,"Hello Rami, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-2-7,notice@example.com,,,Order shipped,"Hello Dana, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-2-8,notice@example.com,,,Order shipped,"Hello Zaid, Your order has shipped and should arrive this week. ",0,0-2
+0-2-9,notice@example.com,,,Order shipped,"Hello Hala, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-2-10,notice@example.com,,,Order shipped,"Hello Tala, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-2-11,notice@example.com,,,Order shipped,"Hello Faris, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-2-12,notice@example.com,,,Order shipped,"Hello Maya, Your order has shipped and should arrive this week. ",0,0-2
+0-2-13,notice@example.com,,,Order shipped,"Hello Sami, Your order has shipped and should arrive this week. https://portal.example.com/home",0,0-2
+0-2-14,notice@example.com,,,Order shipped,"Hello Rana, Your order has shipped and should arrive this week. https://portal.example.com/home",0,0-2
+0-2-15,notice@example.com,,,Order shipped,"Hello Adam, Your order has shipped and should arrive this week. https://portal.example.com/home",0,0-2
+0-2-16,notice@example.com,,,Order shipped,"Hello Jana, Your order has shipped and should arrive this week. ",0,0-2
+0-2-17,notice@example.com,,,Order shipped,"Hello Karim, Your order has shipped and should arrive this week. https://example.com/help",0,0-2
+0-5-0,notice@example.com,,,Receipt,"Hello Sara, Thank you for your payment. Your receipt is available in your account. ",0,0-5
+0-5-1,notice@example.com,,,Receipt,"Hello Omar, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-5-2,notice@example.com,,,Receipt,"Hello Lina, Thank you for your payment. Your receipt is available in your account. https://portal.example.com/home",0,0-5
+0-5-3,notice@example.com,,,Receipt,"Hello Yazan, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-5-4,notice@example.com,,,Receipt,"Hello Noor, Thank you for your payment. Your receipt is available in your account. ",0,0-5
+0-5-5,notice@example.com,,,Receipt,"Hello Ahmad, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-5-6,notice@example.com,,,Receipt,"Hello Rami, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-5-7,notice@example.com,,,Receipt,"Hello Dana, Thank you for your payment. Your receipt is available in your account. https://portal.example.com/home",0,0-5
+0-5-8,notice@example.com,,,Receipt,"Hello Zaid, Thank you for your payment. Your receipt is available in your account. ",0,0-5
+0-5-9,notice@example.com,,,Receipt,"Hello Hala, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-5-10,notice@example.com,,,Receipt,"Hello Tala, Thank you for your payment. Your receipt is available in your account. https://portal.example.com/home",0,0-5
+0-5-11,notice@example.com,,,Receipt,"Hello Faris, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-5-12,notice@example.com,,,Receipt,"Hello Maya, Thank you for your payment. Your receipt is available in your account. ",0,0-5
+0-5-13,notice@example.com,,,Receipt,"Hello Sami, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-5-14,notice@example.com,,,Receipt,"Hello Rana, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-5-15,notice@example.com,,,Receipt,"Hello Adam, Thank you for your payment. Your receipt is available in your account. https://portal.example.com/home",0,0-5
+0-5-16,notice@example.com,,,Receipt,"Hello Jana, Thank you for your payment. Your receipt is available in your account. ",0,0-5
+0-5-17,notice@example.com,,,Receipt,"Hello Karim, Thank you for your payment. Your receipt is available in your account. https://example.com/help",0,0-5
+0-3-0,notice@example.com,,,Lecture,"Hello Sara, The lecture slides for this week are now on the course page. ",0,0-3
+0-3-1,notice@example.com,,,Lecture,"Hello Omar, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-2,notice@example.com,,,Lecture,"Hello Lina, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-3,notice@example.com,,,Lecture,"Hello Yazan, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-4,notice@example.com,,,Lecture,"Hello Noor, The lecture slides for this week are now on the course page. ",0,0-3
+0-3-5,notice@example.com,,,Lecture,"Hello Ahmad, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-6,notice@example.com,,,Lecture,"Hello Rami, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-7,notice@example.com,,,Lecture,"Hello Dana, The lecture slides for this week are now on the course page. https://example.com/help",0,0-3
+0-3-8,notice@example.com,,,Lecture,"Hello Zaid, The lecture slides for this week are now on the course page. ",0,0-3
+0-3-9,notice@example.com,,,Lecture,"Hello Hala, The lecture slides for this week are now on the course page. https://example.com/help",0,0-3
+0-3-10,notice@example.com,,,Lecture,"Hello Tala, The lecture slides for this week are now on the course page. https://example.com/help",0,0-3
+0-3-11,notice@example.com,,,Lecture,"Hello Faris, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-12,notice@example.com,,,Lecture,"Hello Maya, The lecture slides for this week are now on the course page. ",0,0-3
+0-3-13,notice@example.com,,,Lecture,"Hello Sami, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-14,notice@example.com,,,Lecture,"Hello Rana, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-15,notice@example.com,,,Lecture,"Hello Adam, The lecture slides for this week are now on the course page. https://portal.example.com/home",0,0-3
+0-3-16,notice@example.com,,,Lecture,"Hello Jana, The lecture slides for this week are now on the course page. ",0,0-3
+0-3-17,notice@example.com,,,Lecture,"Hello Karim, The lecture slides for this week are now on the course page. https://example.com/help",0,0-3
+0-8-0,notice@example.com,,,Grades,"Hello Sara, Midterm grades were published. Office hours are on Monday. ",0,0-8
+0-8-1,notice@example.com,,,Grades,"Hello Omar, Midterm grades were published. Office hours are on Monday. https://portal.example.com/home",0,0-8
+0-8-2,notice@example.com,,,Grades,"Hello Lina, Midterm grades were published. Office hours are on Monday. https://portal.example.com/home",0,0-8
+0-8-3,notice@example.com,,,Grades,"Hello Yazan, Midterm grades were published. Office hours are on Monday. https://example.com/help",0,0-8
+0-8-4,notice@example.com,,,Grades,"Hello Noor, Midterm grades were published. Office hours are on Monday. ",0,0-8
+0-8-5,notice@example.com,,,Grades,"Hello Ahmad, Midterm grades were published. Office hours are on Monday. https://example.com/help",0,0-8
+0-8-6,notice@example.com,,,Grades,"Hello Rami, Midterm grades were published. Office hours are on Monday. https://portal.example.com/home",0,0-8
+0-8-7,notice@example.com,,,Grades,"Hello Dana, Midterm grades were published. Office hours are on Monday. https://example.com/help",0,0-8
+0-8-8,notice@example.com,,,Grades,"Hello Zaid, Midterm grades were published. Office hours are on Monday. ",0,0-8
+0-8-9,notice@example.com,,,Grades,"Hello Hala, Midterm grades were published. Office hours are on Monday. https://example.com/help",0,0-8
+0-8-10,notice@example.com,,,Grades,"Hello Tala, Midterm grades were published. Office hours are on Monday. https://portal.example.com/home",0,0-8
+0-8-11,notice@example.com,,,Grades,"Hello Faris, Midterm grades were published. Office hours are on Monday. https://portal.example.com/home",0,0-8
+0-8-12,notice@example.com,,,Grades,"Hello Maya, Midterm grades were published. Office hours are on Monday. ",0,0-8
+0-8-13,notice@example.com,,,Grades,"Hello Sami, Midterm grades were published. Office hours are on Monday. https://example.com/help",0,0-8
+0-8-14,notice@example.com,,,Grades,"Hello Rana, Midterm grades were published. Office hours are on Monday. https://example.com/help",0,0-8
+0-8-15,notice@example.com,,,Grades,"Hello Adam, Midterm grades were published. Office hours are on Monday. https://portal.example.com/home",0,0-8
+0-8-16,notice@example.com,,,Grades,"Hello Jana, Midterm grades were published. Office hours are on Monday. ",0,0-8
+0-8-17,notice@example.com,,,Grades,"Hello Karim, Midterm grades were published. Office hours are on Monday. https://portal.example.com/home",0,0-8
+0-10-0,notice@example.com,,,Newsletter,"Hello Sara, Here is the monthly newsletter with events and announcements. ",0,0-10
+0-10-1,notice@example.com,,,Newsletter,"Hello Omar, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-10-2,notice@example.com,,,Newsletter,"Hello Lina, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-10-3,notice@example.com,,,Newsletter,"Hello Yazan, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-10-4,notice@example.com,,,Newsletter,"Hello Noor, Here is the monthly newsletter with events and announcements. ",0,0-10
+0-10-5,notice@example.com,,,Newsletter,"Hello Ahmad, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-10-6,notice@example.com,,,Newsletter,"Hello Rami, Here is the monthly newsletter with events and announcements. https://example.com/help",0,0-10
+0-10-7,notice@example.com,,,Newsletter,"Hello Dana, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-10-8,notice@example.com,,,Newsletter,"Hello Zaid, Here is the monthly newsletter with events and announcements. ",0,0-10
+0-10-9,notice@example.com,,,Newsletter,"Hello Hala, Here is the monthly newsletter with events and announcements. https://example.com/help",0,0-10
+0-10-10,notice@example.com,,,Newsletter,"Hello Tala, Here is the monthly newsletter with events and announcements. https://example.com/help",0,0-10
+0-10-11,notice@example.com,,,Newsletter,"Hello Faris, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-10-12,notice@example.com,,,Newsletter,"Hello Maya, Here is the monthly newsletter with events and announcements. ",0,0-10
+0-10-13,notice@example.com,,,Newsletter,"Hello Sami, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-10-14,notice@example.com,,,Newsletter,"Hello Rana, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-10-15,notice@example.com,,,Newsletter,"Hello Adam, Here is the monthly newsletter with events and announcements. https://example.com/help",0,0-10
+0-10-16,notice@example.com,,,Newsletter,"Hello Jana, Here is the monthly newsletter with events and announcements. ",0,0-10
+0-10-17,notice@example.com,,,Newsletter,"Hello Karim, Here is the monthly newsletter with events and announcements. https://portal.example.com/home",0,0-10
+0-7-0,notice@example.com,,,Project,"Hello Sara, I pushed the changes, can you review the pull request when you can. ",0,0-7
+0-7-1,notice@example.com,,,Project,"Hello Omar, I pushed the changes, can you review the pull request when you can. https://portal.example.com/home",0,0-7
+0-7-2,notice@example.com,,,Project,"Hello Lina, I pushed the changes, can you review the pull request when you can. https://portal.example.com/home",0,0-7
+0-7-3,notice@example.com,,,Project,"Hello Yazan, I pushed the changes, can you review the pull request when you can. https://example.com/help",0,0-7
+0-7-4,notice@example.com,,,Project,"Hello Noor, I pushed the changes, can you review the pull request when you can. ",0,0-7
+0-7-5,notice@example.com,,,Project,"Hello Ahmad, I pushed the changes, can you review the pull request when you can. https://portal.example.com/home",0,0-7
+0-7-6,notice@example.com,,,Project,"Hello Rami, I pushed the changes, can you review the pull request when you can. https://example.com/help",0,0-7
+0-7-7,notice@example.com,,,Project,"Hello Dana, I pushed the changes, can you review the pull request when you can. https://example.com/help",0,0-7
+0-7-8,notice@example.com,,,Project,"Hello Zaid, I pushed the changes, can you review the pull request when you can. ",0,0-7
+0-7-9,notice@example.com,,,Project,"Hello Hala, I pushed the changes, can you review the pull request when you can. https://portal.example.com/home",0,0-7
+0-7-10,notice@example.com,,,Project,"Hello Tala, I pushed the changes, can you review the pull request when you can. https://example.com/help",0,0-7
+0-7-11,notice@example.com,,,Project,"Hello Faris, I pushed the changes, can you review the pull request when you can. https://portal.example.com/home",0,0-7
+0-7-12,notice@example.com,,,Project,"Hello Maya, I pushed the changes, can you review the pull request when you can. ",0,0-7
+0-7-13,notice@example.com,,,Project,"Hello Sami, I pushed the changes, can you review the pull request when you can. https://portal.example.com/home",0,0-7
+0-7-14,notice@example.com,,,Project,"Hello Rana, I pushed the changes, can you review the pull request when you can. https://example.com/help",0,0-7
+0-7-15,notice@example.com,,,Project,"Hello Adam, I pushed the changes, can you review the pull request when you can. https://portal.example.com/home",0,0-7
+0-7-16,notice@example.com,,,Project,"Hello Jana, I pushed the changes, can you review the pull request when you can. ",0,0-7
+0-7-17,notice@example.com,,,Project,"Hello Karim, I pushed the changes, can you review the pull request when you can. https://example.com/help",0,0-7
+0-1-0,notice@example.com,,,Password reset,"Hello Sara, You asked to reset your password. Ignore this message if you did not. ",0,0-1
+0-1-1,notice@example.com,,,Password reset,"Hello Omar, You asked to reset your password. Ignore this message if you did not. https://portal.example.com/home",0,0-1
+0-1-2,notice@example.com,,,Password reset,"Hello Lina, You asked to reset your password. Ignore this message if you did not. https://portal.example.com/home",0,0-1
+0-1-3,notice@example.com,,,Password reset,"Hello Yazan, You asked to reset your password. Ignore this message if you did not. https://example.com/help",0,0-1
+0-1-4,notice@example.com,,,Password reset,"Hello Noor, You asked to reset your password. Ignore this message if you did not. ",0,0-1
+0-1-5,notice@example.com,,,Password reset,"Hello Ahmad, You asked to reset your password. Ignore this message if you did not. https://portal.example.com/home",0,0-1
+0-1-6,notice@example.com,,,Password reset,"Hello Rami, You asked to reset your password. Ignore this message if you did not. https://example.com/help",0,0-1
+0-1-7,notice@example.com,,,Password reset,"Hello Dana, You asked to reset your password. Ignore this message if you did not. https://portal.example.com/home",0,0-1
+0-1-8,notice@example.com,,,Password reset,"Hello Zaid, You asked to reset your password. Ignore this message if you did not. ",0,0-1
+0-1-9,notice@example.com,,,Password reset,"Hello Hala, You asked to reset your password. Ignore this message if you did not. https://example.com/help",0,0-1
+0-1-10,notice@example.com,,,Password reset,"Hello Tala, You asked to reset your password. Ignore this message if you did not. https://portal.example.com/home",0,0-1
+0-1-11,notice@example.com,,,Password reset,"Hello Faris, You asked to reset your password. Ignore this message if you did not. https://example.com/help",0,0-1
+0-1-12,notice@example.com,,,Password reset,"Hello Maya, You asked to reset your password. Ignore this message if you did not. ",0,0-1
+0-1-13,notice@example.com,,,Password reset,"Hello Sami, You asked to reset your password. Ignore this message if you did not. https://example.com/help",0,0-1
+0-1-14,notice@example.com,,,Password reset,"Hello Rana, You asked to reset your password. Ignore this message if you did not. https://portal.example.com/home",0,0-1
+0-1-15,notice@example.com,,,Password reset,"Hello Adam, You asked to reset your password. Ignore this message if you did not. https://portal.example.com/home",0,0-1
+0-1-16,notice@example.com,,,Password reset,"Hello Jana, You asked to reset your password. Ignore this message if you did not. ",0,0-1
+0-1-17,notice@example.com,,,Password reset,"Hello Karim, You asked to reset your password. Ignore this message if you did not. https://example.com/help",0,0-1
+0-4-0,notice@example.com,,,Lunch,"Hello Sara, Are you free for lunch after the class tomorrow. ",0,0-4
+0-4-1,notice@example.com,,,Lunch,"Hello Omar, Are you free for lunch after the class tomorrow. https://portal.example.com/home",0,0-4
+0-4-2,notice@example.com,,,Lunch,"Hello Lina, Are you free for lunch after the class tomorrow. https://portal.example.com/home",0,0-4
+0-4-3,notice@example.com,,,Lunch,"Hello Yazan, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
+0-4-4,notice@example.com,,,Lunch,"Hello Noor, Are you free for lunch after the class tomorrow. ",0,0-4
+0-4-5,notice@example.com,,,Lunch,"Hello Ahmad, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
+0-4-6,notice@example.com,,,Lunch,"Hello Rami, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
+0-4-7,notice@example.com,,,Lunch,"Hello Dana, Are you free for lunch after the class tomorrow. https://portal.example.com/home",0,0-4
+0-4-8,notice@example.com,,,Lunch,"Hello Zaid, Are you free for lunch after the class tomorrow. ",0,0-4
+0-4-9,notice@example.com,,,Lunch,"Hello Hala, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
+0-4-10,notice@example.com,,,Lunch,"Hello Tala, Are you free for lunch after the class tomorrow. https://portal.example.com/home",0,0-4
+0-4-11,notice@example.com,,,Lunch,"Hello Faris, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
+0-4-12,notice@example.com,,,Lunch,"Hello Maya, Are you free for lunch after the class tomorrow. ",0,0-4
+0-4-13,notice@example.com,,,Lunch,"Hello Sami, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
+0-4-14,notice@example.com,,,Lunch,"Hello Rana, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
+0-4-15,notice@example.com,,,Lunch,"Hello Adam, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
+0-4-16,notice@example.com,,,Lunch,"Hello Jana, Are you free for lunch after the class tomorrow. ",0,0-4
+0-4-17,notice@example.com,,,Lunch,"Hello Karim, Are you free for lunch after the class tomorrow. https://example.com/help",0,0-4
