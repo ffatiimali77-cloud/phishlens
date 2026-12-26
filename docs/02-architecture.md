@@ -1,21 +1,15 @@
-# 02. System Architecture — PhishLens
+# 02. Architecture
+| File | Responsibility |
+|---|---|
+| `phishlens/core.py` | Input loading, email parsing, rules, verdict bands |
+| `phishlens/ml.py` | Training, prediction, word contributions, score combination, evaluation |
+| `phishlens/__main__.py` | Command line and JSON/CSV output |
+| `scripts/generate.py` | Synthetic data |
 
-## 1. Architectural Pattern
-**PhishLens** follows a modular, offline-first **Pipeline Architecture** implemented in Python. Every email passes through sequential stages without triggering any network activity.
+Flow: input -> parse -> rules -> model -> combine -> report.
 
-## 2. Data Flow Pipeline
-1. **Input:** `.eml` file, raw text (`stdin`), or CSV dataset.
-2. **Email Parser (`parser.py`):** Extracts headers (`From`, `Reply-To`, `Subject`), cleans HTML body text, and extracts URLs safely.
-3. **Rule Engine (`rules.py`):** Checks static security rules (IP URLs, shorteners, sender mismatch, urgency words).
-4. **ML Classifier (`model.py`):** Scores text using TF-IDF + Logistic Regression (`phish_prob`).
-5. **Decision Combiner (`scorer.py`):** Blends rule points and ML score into a `0–100` risk score and final verdict (`benign`, `suspicious`, `phishing`).
-## 3. Module Responsibilities
+Combined score = max(rules, 80 x probability + 0.2 x rules).
 
-| Module | Responsibility |
-| :--- | :--- |
-| `phishlens/parser.py` | Parses `.eml` files and raw text safely using Python's `email` library. |
-| `phishlens/rules.py` | Evaluates deterministic security heuristics and returns triggered rule IDs. |
-| `phishlens/model.py` | Handles TF-IDF feature extraction, Logistic Regression training, and inference. |
-| `phishlens/scorer.py` | Blends rule scores with ML probabilities into an interpretable final verdict. |
-| `phishlens/evaluate.py` | Runs offline benchmarks comparing `majority`, `rules_only`, and `combined` models. |
-| `phishlens/cli.py` | Provides the CLI commands (`analyze`, `batch`, `train`, `evaluate`). |
+Trust boundary: the email is untrusted data. It is parsed as text; links are never opened.
+
+Tradeoffs: (1) `max` keeps a strong rule hit even if the model disagrees, but the model can raise false alarms. (2) A command line is simple to test but less friendly than a GUI.

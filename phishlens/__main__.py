@@ -29,6 +29,8 @@ def analyze(path, out):
                         safe(", ".join(r["words"]))])
     for r in results:
         print(f"{r['id']!r}: {r['verdict']} ({r['score']}/100) {[x['rule'] for x in r['rules']]}")
+        if r["words"]:
+            print(f"  words that raised the model score: {', '.join(r['words'])!r}")
 
 def main():
     p = argparse.ArgumentParser(prog="phishlens")
@@ -47,4 +49,5 @@ def main():
     except (OSError, ValueError) as err:
         sys.exit(f"error: {err}")
 
-main()
+if __name__ == "__main__":
+    main()

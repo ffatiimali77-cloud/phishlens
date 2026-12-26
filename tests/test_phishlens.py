@@ -1,3 +1,4 @@
+import os
 import socket
 import pytest
 from phishlens.core import make, check, verdict, load
@@ -34,3 +35,19 @@ def test_bad_url_and_batch(tmp_path):
     p.write_text("id,body\n1,http://[bad\n2,hello\n")
     assert [m["id"] for m in load(p)] == ["1", "2"]
     for m in load(p): check(m)
+
+def test_full_analyze_offline(tmp_path, monkeypatch):
+    import io, sys
+    from phishlens import ml
+    from phishlens.__main__ import analyze
+    data = os.path.abspath("data")
+    monkeypatch.setattr(ml, "MODEL", tmp_path / "model.joblib")
+    ml.train(data)
+    batch = tmp_path / "b.csv"
+    batch.write_text("id,body\n1,hello\n")
+    text = tmp_path / "t.txt"
+    text.write_text("Verify now http://192.0.2.7")
+    monkeypatch.setattr(sys, "stdin", io.TextIOWrapper(io.BytesIO(text.read_bytes())))
+    for source in ["data/sample.eml", str(batch), str(text), "-"]:
+        analyze(source, tmp_path / "out")
+        assert (tmp_path / "out" / "results.json").exists()

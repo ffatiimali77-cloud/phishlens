@@ -1,11 +1,6 @@
-# 05. Testing & Verification — PhishLens
+# 05. Testing
+Run `python -m pytest -q`: 10 tests.
+They cover the URL rules, a benign link, the Reply-To rule, the sample .eml, a CSV with a malformed URL,
+and a full analysis of .eml, CSV, text file and stdin with network calls blocked.
 
-## 1. Automated Test Suite (`pytest`)
-All 9 unit and integration tests pass (`python -m pytest -q`), covering:
-* **Email Parsing:** Extracting headers, plain text, HTML stripping, and URL parsing.
-* **Rule Engine:** Triggering rules for IP-based URLs, URL shorteners, sender mismatch, and urgency cues.
-* **ML & Scoring:** End-to-end training, model serialization (`joblib`), and combined risk scoring.
-* **CLI Exit Codes:** Verifying exit code `0` for clean runs, `1` for phishing verdicts, and `2` for missing files.
-
-## 2. Continuous Integration (CI)
-GitHub Actions (`.github/workflows/ci.yml`) automatically installs dependencies and runs `pytest` on every push to `main`.
+CI: `.github/workflows/ci.yml` runs the tests on push and pull request.

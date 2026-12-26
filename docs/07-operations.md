@@ -8,4 +8,4 @@
 5. Train model artifact: `python -m phishlens train`
 
 ## 2. Model Retraining
-To retrain on updated email samples, replace `data/train.csv` (keeping `text` and `label` columns) and re-run `python -m phishlens train` to overwrite `models/model.joblib`.
+To retrain on updated email samples, replace `data/train.csv` (keeping the same columns) and re-run `python -m phishlens train` to overwrite `models/model.joblib`.

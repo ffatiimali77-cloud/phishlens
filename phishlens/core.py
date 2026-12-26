@@ -1,5 +1,5 @@
 """Offline parsing and rules. Nothing here opens links or resolves domains."""
-import csv, ipaddress, re
+import csv, ipaddress, re, sys
 from email import policy
 from email.parser import BytesParser
 from email.utils import parseaddr
@@ -38,6 +38,11 @@ def _eml(path):
                 parts[0] if parts else "")
 
 def load(path):
+    if str(path) == "-":  # pasted or piped text
+        data = sys.stdin.buffer.read(MAX_BYTES + 1)
+        if len(data) > MAX_BYTES:
+            raise ValueError("input is larger than 2 MB")
+        return [make("stdin", body=data.decode("utf-8-sig", errors="replace"))]
     path = Path(path)
     if path.stat().st_size > MAX_BYTES:
         raise ValueError("input is larger than 2 MB")

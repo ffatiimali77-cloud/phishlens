@@ -1,31 +1,31 @@
-# 03. Dataset, Model & Error Analysis — PhishLens
+# 03. Data, model and error analysis
+## Data
+432 synthetic emails from `scripts/generate.py` (seed 7): 24 templates x 18 names. Label 1 = phishing, 0 = legitimate.
+Split by whole template: train 288, validation 72, test 72 (about 67/17/17). No real or private data.
 
-## 1. Dataset Overview
-The dataset consists of **432 synthetic emails** generated deterministically via `scripts/generate.py` (using a fixed random seed for reproducibility):
-* **Training Split (`train.csv`):** 288 samples
-* **Validation Split (`val.csv`):** 72 samples
-* **Test Split (`test.csv`):** 72 samples
+## Model
+TF-IDF (word unigrams and bigrams) + Logistic Regression. URLs are removed from the text before the model.
+A message counts as flagged when the score is 35 or more.
 
-## 2. Final Test Set Evaluation Results
-Evaluated once on the held-out `test` split (`python -m phishlens evaluate --split test`):
+## Test results (72 messages: 36 phishing, 36 legitimate)
+| Method | Precision | Recall | F1 |
+|---|---|---|---|
+| Majority | 0.00 | 0.00 | 0.00 |
+| Rules only | 1.00 | 0.44 | 0.62 |
+| Rules + ML | 0.67 | 1.00 | 0.80 |
 
-| Model / Baseline | Precision | Recall | F1-Score |
-| :--- | :---: | :---: | :---: |
-| **Majority Baseline** | 0.00 | 0.00 | 0.00 |
-| **Rules-Only Baseline** | 1.00 | 0.44 | 0.62 |
-| **Combined (Rules + ML)** | **0.67** | **1.00** | **0.80** |
-## 3. Error Analysis (Qualitative Review)
+Per-class results are in `models/metrics_test.json`.
 
-### False Positives (Benign flagged as Suspicious/Phishing)
-1. **IT Password Expiry Notice:** Triggered urgency keywords ("verify immediately") despite originating from an internal corporate domain.
-2. **Marketing Newsletter with Tracking Link:** Redirect URLs resembled obfuscated tracking parameters, adding rule risk points.
-3. **Invoice Reminder:** Financial terms ("overdue invoice", "payment") elevated the TF-IDF phishing probability.
-4. **Shared Cloud Document Alert:** External file-sharing links triggered cautious scoring thresholds.
-5. **Account Security Alert:** Legitimate two-factor authentication alerts shared vocabulary with credential-harvesting templates.
+## Errors on the test set
+False positives (Rules + ML): 18, all variants of one legitimate template, "Sign in notice".
+Example ids 0-11-0, 0-11-1, 0-11-2: rule score 0, probability 0.64, final score 51.
+Top words: "sign", "sign in". The model links sign-in wording with phishing.
 
-### False Negatives (Phishing missed by Rules-Only)
-1. **Spear-Phishing Without Links:** Plain-text pretexting emails requesting a reply without embedded URLs bypassed link-based rules.
-2. **Newly Registered Lookalike Domain:** Clean domain structure without IP addresses or shorteners evaded deterministic URL rules.
-3. **Calm-Tone Executive Request:** Lacked urgency cues, relying on subtle social engineering caught only by the combined ML model.
-4. **Minimalist HTML Body:** Short message body provided fewer TF-IDF tokens, requiring combined rule weighting.
-5. **Legitimate Hosting Abuse:** Phishing page hosted on a trusted cloud storage domain avoided suspicious-TLD rules.
+False negatives (Rules + ML): none on this test set.
+
+False negatives (rules only): 20, from two templates: "Storage" (12) and "Security alert" (8).
+Example ids 1-11-0, 1-11-1, 1-7-4: the rule score stayed below 35.
+
+## Limitations
+The test set has only 4 templates, so the 18 errors are one mistake repeated, not 18 different ones.
+Results on synthetic data do not show performance on real email.

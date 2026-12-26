@@ -1,15 +1,11 @@
-# 06. CLI Reference — PhishLens
+# 06. CLI reference
+| Command | Purpose |
+|---|---|
+| `python -m phishlens analyze --input FILE --out report/` | .eml, .csv (needs a `body` column) or text file |
+| `python -m phishlens analyze --input - --out report/` | pasted or piped text |
+| `python -m phishlens train` | train the model |
+| `python -m phishlens evaluate --split val` or `test` | compare the methods |
 
-## 1. Available Commands
+To paste: run the `--input -` command, paste, then press Ctrl+Z and Enter (Windows) or Ctrl+D (Linux/macOS).
 
-| Command | Description | Example |
-| :--- | :--- | :--- |
-| `analyze` | Scan a single `.eml` file or raw text | `python -m phishlens analyze sample.eml` |
-| `batch` | Scan multiple emails from a CSV file | `python -m phishlens batch data/test.csv` |
-| `train` | Train TF-IDF + Logistic Regression model | `python -m phishlens train` |
-| `evaluate` | Evaluate baselines on `val` or `test` split | `python -m phishlens evaluate --split test` |
-
-## 2. Exit Codes
-* `0`: Analysis completed (`benign` or `suspicious`) or command succeeded.
-* `1`: High-confidence `phishing` verdict detected.
-* `2`: Invalid arguments, missing input file, or corrupted data.
+Output: `results.json` and `results.csv`. Exit code 0 on success, 1 on an input error, 2 on wrong arguments.

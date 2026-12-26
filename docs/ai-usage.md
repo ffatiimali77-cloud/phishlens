@@ -6,3 +6,6 @@
 ## 2. Verification & Human Oversight
 * All AI-generated code and heuristic rules were manually reviewed, executed locally, and verified using `pytest` and GitHub Actions CI.
 * Evaluation metrics on `val` and `test` splits were computed deterministically by running the local Python pipeline without external intervention.
+
+## 3. Later corrections
+Claude was also used to add stdin input, word printing and one offline test, and to correct the documentation against the code.
