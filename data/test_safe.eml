@@ -1,0 +1,14 @@
+From: support@example.com
+To: user@example.com
+Subject: Meeting Reminder
+Reply-To: support@example.com
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hello,
+
+This is a reminder about our scheduled meeting tomorrow.
+Please review the meeting notes when you have time.
+
+Thank you,
+Support Team
